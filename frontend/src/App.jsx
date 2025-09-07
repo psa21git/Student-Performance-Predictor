@@ -7,7 +7,7 @@ function App() {
 
   return (
     <div>
-      <h1>Student Performance Predictor</h1>
+      <h1 className="page-title">Student Performance Predictor</h1>
       <FormInput onResult={setResult} />
       <ResultDisplay result={result} />
     </div>
